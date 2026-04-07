@@ -192,3 +192,4 @@ recorder_html = """
 </body>
 </html>
 """
+components.html(recorder_html, height=800, scrolling=False)
