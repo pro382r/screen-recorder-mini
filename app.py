@@ -4,10 +4,8 @@ import streamlit.components.v1 as components
 # পেজ কনফিগারেশন
 st.set_page_config(page_title="Screen Recorder", layout="wide")
 
-# টাইটেল (Streamlit native)
 st.title("Streamlit Screen Recorder")
 
-# আপনার দেওয়া HTML/JS কোডটি এখানে স্ট্রিং হিসেবে রাখা হয়েছে
 recorder_html = """
 <!DOCTYPE html>
 <html lang="en">
